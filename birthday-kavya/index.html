@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#170f2e">
+<title>Happy Birthday, Kavya 🎂</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&family=Caveat:wght@600&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg"></canvas>
+<div id="fp"></div>
+<video id="vid" muted loop playsinline hidden></video>
+<canvas id="cf"></canvas>
+
+<div id="gate">
+  <div><button id="gift" aria-label="Open your gift">🎁</button>
+  <p>Kavya, this one’s for you</p><small>tap the gift to open</small></div>
+</div>
+
+<main>
+<header id="hero">
+  <div class="slides" id="sl"></div>
+  <span class="fl" style="left:8%;top:22%">🎈</span><span class="fl" style="right:9%;top:30%;animation-delay:1s">✨</span>
+  <span class="fl" style="left:14%;bottom:24%;animation-delay:2s">🌸</span><span class="fl" style="right:14%;bottom:20%;animation-delay:.6s">🧸</span>
+  <div class="hc">
+    <div class="hand">to my vargeez</div>
+    <h1>Happy Birthday <span id="nm">Kavya</span></h1>
+    <p class="l">Here’s a little corner of the internet that’s only about you.</p>
+  </div>
+  <div class="cue">scroll ↓</div>
+</header>
+
+<section class="sec"><h2>A letter for you</h2><p class="sub">written from the heart</p>
+  <div id="lt" class="panel"><p id="lp"></p>
+  <div class="nav"><button id="pv">← back</button><span id="pg"></span><button id="nx">next →</button></div></div>
+</section>
+
+<section class="sec"><h2>Why you’re the best</h2><p class="sub">four things I’m sure about</p>
+  <div id="rs"></div></section>
+
+<section class="sec"><h2>Memories you keep</h2><p class="sub">tap a photo to see it bigger</p>
+  <div id="gal"></div></section>
+
+<section class="sec"><h2>Play zone</h2><p class="sub">tiny games, made for you</p>
+  <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-g="g1">🎈 Pop</button><button role="tab" aria-selected="false" data-g="g2">🃏 Match</button><button role="tab" aria-selected="false" data-g="g3">🪙 Scratch</button></div>
+  <div class="panel game" id="g1"><h3>Pop the balloons</h3><div class="bls" id="bls"></div><div id="pm">Each balloon hides a wish.</div><small id="pc">0 / 8 popped</small></div>
+  <div class="panel game" id="g2" hidden><h3>Find the pairs</h3><div id="mg"></div><small id="mc">Flip two cards at a time.</small></div>
+  <div class="panel game" id="g3" hidden><h3>Scratch your surprise</h3><div id="sc"><span id="st"></span><canvas id="scv"></canvas></div><small>Use your finger or mouse.</small></div>
+</section>
+
+<section class="sec" id="songS" hidden><h2>Our song</h2><p class="sub">this one sounds like you</p><iframe class="yt" id="yt" allow="autoplay;encrypted-media" allowfullscreen title="Song"></iframe></section>
+<section class="sec" id="voiceS" hidden><h2>A voice note</h2><p class="sub">press play</p><audio id="vo" controls></audio></section>
+
+<section class="sec"><h2>Open when…</h2><p class="sub">six little envelopes</p><div class="ev" id="ev"></div></section>
+
+<section class="sec"><h2>Make a wish</h2><p class="sub">blow out the candles</p>
+  <div class="cdl" id="cdl"><span>🕯️</span><span>🕯️</span><span>🕯️</span></div><div class="cake">🎂</div>
+  <button class="big" id="blow">Blow the candles</button><div id="end"></div></section>
+<section class="sec" id="review"><h2>One last thing</h2><p class="sub">tell me honestly</p>
+  <div class="rv"><div class="rvi"><div class="em">💌</div><h3>Did you like your surprise?</h3>
+  <textarea id="rvt" rows="3" maxlength="300" placeholder="Write a little review or comment (optional)…" aria-label="Your review"></textarea>
+  <div class="yn"><button class="yes" id="yes">Yes 💚</button><button class="no" id="no">No 💔</button></div>
+  <p id="rvm" aria-live="polite">you are most welcome</p></div></div></section>
+<footer>Made with efforts, for Kavya 💜</footer>
+</main>
+
+<div id="sad" aria-hidden="true"></div>
+<div id="lb"><img alt=""></div><div id="md" role="dialog"><div id="mt"></div></div>
+<label class="add" id="addl">＋ Add your photos<input type="file" id="fi" accept="image/*" multiple></label>
+
+<script src="script.js"></script>
+</body>
+</html>
